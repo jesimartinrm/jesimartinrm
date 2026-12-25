@@ -9,7 +9,7 @@ PhD student in Data Science at the University of the Philippines Diliman. Techni
 ## Not public yet
 
 - Native neurons vs SAEs for sycophancy, with H. Medina and J. A. Soriano. On Gemma-2-2B-IT, a random 3.2% mask performed as well as targeted neuron fine-tuning. That is the result I currently stand behind. Write-up this December.
-- SAE reconstruction error ("dark matter"). Code and results targeted for 21 Dec 2026.
+- SAE reconstruction error ("dark matter"). Code and results targeted for 28 Dec 2026.
 - DMD for sycophancy flips inside small models. In progress.
 
 Python, git, and the shell. No CTF or AppSec background yet.
